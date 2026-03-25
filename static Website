@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - Static Website Deployment</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0d6efd;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Static Website Deployment Project</h1>
+    <p>Serverless Platform using Cloudflare Workers</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#">Project</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📌 Project Overview</h2>
+        <p>
+            This project demonstrates how a static website can be deployed using a serverless platform.
+            It eliminates the need for managing servers and provides fast, scalable hosting.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Objectives</h2>
+        <ul>
+            <li>Understand static website development</li>
+            <li>Use GitHub for version control</li>
+            <li>Deploy using Cloudflare Workers</li>
+            <li>Access website via public URL</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>⚙️ Technologies Used</h2>
+        <ul>
+            <li>HTML for webpage structure</li>
+            <li>CSS for styling</li>
+            <li>GitHub for repository management</li>
+            <li>Cloudflare Workers for deployment</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>👨‍💻 User Roles</h2>
+        <p><strong>Developer:</strong> Creates and uploads the website files.</p>
+        <p><strong>End User:</strong> Accesses the deployed website using a browser.</p>
+    </div>
+
+    <div class="card">
+        <h2>🚀 Deployment Process</h2>
+        <ul>
+            <li>Create GitHub repository</li>
+            <li>Add HTML files</li>
+            <li>Connect repository to Cloudflare</li>
+            <li>Deploy automatically</li>
+            <li>Access live URL</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🔗 Live Website</h2>
+        <p>
+            <a href="https://staticwebsite.abhishek17255.workers.dev" target="_blank">
+                Click here to view deployed site
+            </a>
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Static Website Deployment Project</p>
+</footer>
+
+</body>
+</html>
